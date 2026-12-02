@@ -1,0 +1,57 @@
+
+/* VARIABLES GENERALES */
+
+:root {
+
+    /* COLORES PRINCIPALES */
+
+    --color-fondo: #F5F0E8;
+    --color-tarjeta: #E8D8C5;
+
+    /* COLORES DE TEXTO */
+
+    --color-texto: #38271E;
+    --color-secundario: #887567;
+
+    /* COLORES DE ACENTO */
+
+    --color-cafe: #754C35;
+    --color-crema: #D5B99B;
+
+    /* DISEÑO */
+
+    --radio-borde: 20px;
+    --espaciado: 20px;
+
+    /* SOMBRAS */
+
+    --sombra: 0 5px 15px rgba(56, 39, 30, 0.10);
+
+    /* TIPOGRAFÍAS */
+
+    --fuente-titulos: 'Playfair Display', serif;
+    --fuente-textos: 'DM Sans', sans-serif;
+
+}
+
+
+/* MODO OSCURO */
+
+@media (prefers-color-scheme: dark) {
+
+    :root {
+
+        --color-fondo: #1C1916;
+        --color-tarjeta: #302720;
+
+        --color-texto: #F5EDE3;
+        --color-secundario: #C0AA97;
+
+        --color-cafe: #C18A61;
+        --color-crema: #76563F;
+
+        --sombra: 0 5px 15px rgba(0, 0, 0, 0.30);
+
+    }
+
+}
